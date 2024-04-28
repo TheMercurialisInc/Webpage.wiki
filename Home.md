@@ -4,6 +4,6 @@ Welcome to the official Wikipedia page of Mercurialis Inc., the Oldest corporati
 
 ## Contents ##
 * [[#General_Information|General Information]]
-* [[#Corp_History|Corp History]]
-* [[#Corp_Media|Corp Media]]
+* [[#Corporation_History|Corporation History]]
+* [[#Official_Media|Official Media]]
 * [[#EVE_Online_Tools|EVE Online Tools]]
